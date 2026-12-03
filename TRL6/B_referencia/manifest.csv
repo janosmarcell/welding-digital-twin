@@ -8,3 +8,7 @@ darab,szerep,eredeti_fajlnev,egyseges_fajlnev,sha256,megjegyzes
 023,1_felul_alt,31822.jpg,TRL6_s023_1_felul_alt1_20261203.jpg,3d0459d16f361dc1395d0f83428a00fa7be4155fa369ac04178dec1e5fbd0149,"ismétlés, nem elsődleges"
 023,2_vagas,31824.jpg,TRL6_s023_2_vagas_20261203.jpg,e8c9cfbdc37ff86c57f6b7ddbbcbc1d349245e8ae56791bec7fa20f64cdf7645,"mérési; vaku; az egyik félen félbemaradt első vágás (~1 mm-es lemezke a hátlapnál), a felület síkban van"
 023,x_egyeb,31825.jpg,TRL6_s023_x_veg_felol_20261203.jpg,b38ec6b0c221a25993a10d27c0403eae81619608ce2f49e6dc2631e53eac91d0,"felek a vég felől; nem mérési"
+079,1_felul,31827.jpg,TRL6_s079_1_felul_20261203.jpg,e9ad3c111ecd5cfbad505b4c368600a639f0e76fad5a3fa9d74f12bc0a2a406a,"mérési; vaku; fejlécben a tolómérős értékek"
+079,2_vagas,31828.jpg,TRL6_s079_2_vagas_20261203.jpg,1bdc20decfa06776c668e6b016e4b1f60a81fddd74aac5934a346d2f1d91fcbb,"mérési; vaku; az A fél felülete rozsdás (fűrészelt, maratás nélkül)"
+079,2_vagas_alt,31829.jpg,TRL6_s079_2_vagas_alt1_20261203.jpg,e6c8d2670a0918653ac95a00179d47fd8c5f8668231b327405be219517dbbd11,"vaku nélkül; nem elsődleges"
+079,x_egyeb,31830.jpg,TRL6_s079_x_veg_felol_20261203.jpg,9aadb1844be500b02adcad90c3713aed8280db06927c0a224aa141c064f52196,"felek a vég felől; nem mérési"
