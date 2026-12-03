@@ -4,3 +4,7 @@ darab,szerep,eredeti_fajlnev,egyseges_fajlnev,sha256,megjegyzes
 003,2_vagas_alt,IMG20261203122804.jpg,TRL6_s003_2_vagas_alt1_20261203.jpg,7c615bcdb01247d762c75077f56fa2a8dc923caecb81f8e845db261b4cee14eb,"vaku nélkül; nem elsődleges"
 003,2_vagas_alt,IMG20261203122807.jpg,TRL6_s003_2_vagas_alt2_20261203.jpg,87236ee2f0a8c37ed775e0e57a2b304d482af02adc11dfb285562fbe5af81f61,"vaku nélkül; nem elsődleges"
 003,x_szemlelteto,IMG20261203122523.jpg,TRL6_s003_x_kezbol_20261203.jpg,2bac9306ed51fe6fb55de90d7f7cbe39d4c578b55d2f0a153ea137890e5521fc,"kézből, szemléltetés; nem mérési"
+023,1_felul,31823.jpg,TRL6_s023_1_felul_20261203.jpg,1823132f406cad81efa5fe092ad3582222908dc5985a17cea1372d91a504690c,"mérési; vaku; az élesebb a két felülnézet közül; fejlécben a tolómérős értékek"
+023,1_felul_alt,31822.jpg,TRL6_s023_1_felul_alt1_20261203.jpg,3d0459d16f361dc1395d0f83428a00fa7be4155fa369ac04178dec1e5fbd0149,"ismétlés, nem elsődleges"
+023,2_vagas,31824.jpg,TRL6_s023_2_vagas_20261203.jpg,e8c9cfbdc37ff86c57f6b7ddbbcbc1d349245e8ae56791bec7fa20f64cdf7645,"mérési; vaku; az egyik félen félbemaradt első vágás (~1 mm-es lemezke a hátlapnál), a felület síkban van"
+023,x_egyeb,31825.jpg,TRL6_s023_x_veg_felol_20261203.jpg,b38ec6b0c221a25993a10d27c0403eae81619608ce2f49e6dc2631e53eac91d0,"felek a vég felől; nem mérési"
