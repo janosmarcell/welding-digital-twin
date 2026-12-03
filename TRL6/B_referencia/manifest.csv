@@ -12,3 +12,7 @@ darab,szerep,eredeti_fajlnev,egyseges_fajlnev,sha256,megjegyzes
 079,2_vagas,31828.jpg,TRL6_s079_2_vagas_20261203.jpg,1bdc20decfa06776c668e6b016e4b1f60a81fddd74aac5934a346d2f1d91fcbb,"mérési; vaku; az A fél felülete rozsdás (fűrészelt, maratás nélkül)"
 079,2_vagas_alt,31829.jpg,TRL6_s079_2_vagas_alt1_20261203.jpg,e6c8d2670a0918653ac95a00179d47fd8c5f8668231b327405be219517dbbd11,"vaku nélkül; nem elsődleges"
 079,x_egyeb,31830.jpg,TRL6_s079_x_veg_felol_20261203.jpg,9aadb1844be500b02adcad90c3713aed8280db06927c0a224aa141c064f52196,"felek a vég felől; nem mérési"
+147,1_felul,31832.jpg,TRL6_s147_1_felul_20261203.jpg,fe63697ff64caeb1bbce39bef59a376e8898eca88252cd5efaa7485f965e8b00,"mérési; vaku; az élesebb a két felülnézet közül; fejlécben a tolómérős értékek (A félhossz olvashatóság miatt újraírva)"
+147,1_felul_alt,31831.jpg,TRL6_s147_1_felul_alt1_20261203.jpg,d335434b874d688945c8790fdbd960a151fbb88baddb0d646827f4e59b520fe9,"ismétlés, nem elsődleges"
+147,2_vagas,31833.jpg,TRL6_s147_2_vagas_20261203.jpg,ace557614047001451a7400716cffee1e33eba4d271c898941d90504dc7868e6,"mérési; vaku"
+147,2_vagas_alt,31834.jpg,TRL6_s147_2_vagas_alt1_20261203.jpg,9af85697d8f00b5b1439090e665738d2eb07c4f270ee4ea13e1fce149a202e08,"vaku nélkül; nem elsődleges"
