@@ -23,3 +23,8 @@ darab,szerep,eredeti_fajlnev,egyseges_fajlnev,sha256,megjegyzes
 022,1_felul_alt,31840.jpg,TRL6_s022_1_felul_alt1_20261203.jpg,965292e7ddb44b4542eb4cafb59e750dea26cb3e4b4b36c8a96d1586e2a4a83d,"vaku nélkül; nem elsődleges"
 022,2_vagas,31841.jpg,TRL6_s022_2_vagas_20261203.jpg,36af0411dc59e9e6e9531f8ccb8084e95b7c652613ba312bd232c58649140fb7,"mérési (kiegészítő); vaku"
 022,2_vagas_alt,31842.jpg,TRL6_s022_2_vagas_alt1_20261203.jpg,da412af0b3a544bf0fabdee04c2b6ae29c9f2e6e80b4beaebd2a0586bb65c96e,"vaku nélkül; nem elsődleges"
+060,1_felul,31844.jpg,TRL6_s060_1_felul_20261203.jpg,e1a85ac41f3a305875e795e30296a3c7f22e2b279b9d290bbc5c31b3f38f5610,"mérési (kiegészítő); vaku; fekvő tájolás; az élesebb felülnézet"
+060,1_felul_alt,31843.jpg,TRL6_s060_1_felul_alt1_20261203.jpg,737bdea8ebe60bb031855708b7bed97e6347efc8305accd2275b1583542c4982,"ismétlés, nem elsődleges"
+060,1_felul_alt,31845.jpg,TRL6_s060_1_felul_alt2_20261203.jpg,b201a73d7ee8dfa542013de93a18c9834d55c96c5a9f14ef2c1278ab5779c570,"vaku nélkül; nem elsődleges"
+060,2_vagas,31846.jpg,TRL6_s060_2_vagas_20261203.jpg,cee484ba98fc682338eeff9d26ecc90062af76560b328469aad227a79c85eda4,"mérési (kiegészítő); vaku"
+060,2_vagas_alt,31847.jpg,TRL6_s060_2_vagas_alt1_20261203.jpg,aeb9104fde183aa8c8ef35fd00aaf00f7c54e38450ad658c9298e2820d086b28,"vaku nélkül; nem elsődleges"
