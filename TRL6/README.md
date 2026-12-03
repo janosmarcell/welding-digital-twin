@@ -2,6 +2,10 @@
 
 **Állapot:** nem teljesült – terv (egyszerűsítve 2026-11-17; lásd `Hegesztesi_DT_TRL6_Leiras.docx` a beadási anyagban).
 
+**Jóváhagyási lap:** aláírva 2026-12-03 (az utolsó elektronikus aláírás időbélyege 2026-12-03 05:36:28 CET; ettől a naptól készülhetnek mérési célú felvételek). A lap a mérések előtt rögzíti a hatókört, a G6-01…G6-05 kapukat és határértékeiket, a mintát és a szerepeket; a nevek és aláírások csak a beadási csomagban szerepelnek. Az aláírt PDF SHA-256: `735e1e170b29a50fd856369945068e40e9f389719d64bb4a0008c92fcf18abd6`.
+
+**Hatókör (2026-12-01):** releváns környezet a robotcella, a 2023-as éles sorozat adataival és fizikai darabjaival. A rész: visszajátszás a javított ívjel-úttal; B rész: szétvágott darabok (alapminta 3, 23, 79, 121, 147; kiegészítő 19, 22, 60, 85, 99, 110), fűrészelt vágási felület, maratás nélkül; C rész: integrált bemutató. Az élő cellanap a javított rendszerrel és a maratott makrocsiszolat a TRL 7 része.
+
 **A TRL 5-ből (teljesült, 2026-11-13; aláírva 2026-11-17):**
 - a T5-02 jelanomália-detektor ide került (jóváhagyva 2026-11-10);
 - **a cellanap előtt kötelező az ívjel-javítás** (`../TRL5/robotvis_validacio/ivjel_javitas_v1/`). A T5-01 1. köre szerint a weboldalról jövő TorchSignal a varratvégeknél kb. 0,5 s-ot késik, a kezelői próba szerint pedig a böngészőablak láthatósága is rontja az adatteljességet;
