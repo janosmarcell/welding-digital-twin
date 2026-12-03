@@ -16,3 +16,6 @@ darab,szerep,eredeti_fajlnev,egyseges_fajlnev,sha256,megjegyzes
 147,1_felul_alt,31831.jpg,TRL6_s147_1_felul_alt1_20261203.jpg,d335434b874d688945c8790fdbd960a151fbb88baddb0d646827f4e59b520fe9,"ismétlés, nem elsődleges"
 147,2_vagas,31833.jpg,TRL6_s147_2_vagas_20261203.jpg,ace557614047001451a7400716cffee1e33eba4d271c898941d90504dc7868e6,"mérési; vaku"
 147,2_vagas_alt,31834.jpg,TRL6_s147_2_vagas_alt1_20261203.jpg,9af85697d8f00b5b1439090e665738d2eb07c4f270ee4ea13e1fce149a202e08,"vaku nélkül; nem elsődleges"
+019,1_felul,31836.jpg,TRL6_s019_1_felul_20261203.jpg,2164b064471ac55327d81249e21578a69999d260d4e68de2c80bfd0981ddc568,"mérési (kiegészítő); vaku; a fejléc felső sora (lemezszélesség) nincs a képen"
+019,2_vagas,31837.jpg,TRL6_s019_2_vagas_20261203.jpg,4ffef788379a76c8b3075cab06c2d72abdb202ed4af0ffcc459e9e5e4c9031ef,"mérési (kiegészítő); vaku"
+019,2_vagas_alt,31838.jpg,TRL6_s019_2_vagas_alt1_20261203.jpg,59b73bba52986f875db37560e2af624331607d8bf24859c9b4645c75e71458b2,"vaku nélkül; nem elsődleges"
