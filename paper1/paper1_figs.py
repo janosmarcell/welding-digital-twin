@@ -79,8 +79,11 @@ for ax, col, lab in zip(axs, ["I", "V", "WFS"], ["Set current [A]", "Set voltage
     ax.plot(Q.idx, Q[col], color=C1, lw=1.3, marker="o", ms=2.4)
     ax.set_ylabel(lab); ax.set_xlabel("Piece index within speed group")
     if abs(odd[col] - Q.loc[Q.idx == 15, col].iloc[0]) > 1e-6:
-        ax.plot([15], [odd[col]], marker="o", ms=4, mfc="white", mec=C2, mew=1.2, lw=0)
-        ax.annotate("g01_s15", (15, odd[col]), (19, odd[col] + (0.6 if col == "V" else -0.5)), fontsize=6.3, color=INK2,
+        plan = Q.loc[Q.idx == 15, col].iloc[0]
+        ax.plot([15, 15], [plan, odd[col]], color=C2, lw=0.8, ls=":", zorder=1)
+        ax.plot([15], [odd[col]], marker="o", ms=4, mfc="white", mec=C2, mew=1.2, lw=0, zorder=3)
+        lo, hi = ax.get_ylim(); dy = -0.08 * (hi - lo)
+        ax.annotate("g01_s15 (logged)", (15, odd[col]), (18.5, odd[col] + dy), fontsize=6.3, color=INK2, va="center",
                     arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.6))
 for a, l in zip(axs, "abc"): panel(a, l)
 fig.suptitle("Synergic parameter ramp, identical in all five travel-speed groups (30–70 cm/min) except g01_s15", x=0.01, ha="left", fontsize=8.5, fontweight="bold")
