@@ -22,8 +22,8 @@ def setup():
         "pdf.fonttype": 42})
 
 
-def panel(ax, letter):
-    ax.annotate(letter, (0, 1), xycoords="axes fraction", xytext=(-34, 6), textcoords="offset points",
+def panel(ax, letter, dx=-34):
+    ax.annotate(letter, (0, 1), xycoords="axes fraction", xytext=(dx, 6), textcoords="offset points",
                 ha="left", va="bottom", fontsize=9, fontweight="bold", color=INK)
 
 
