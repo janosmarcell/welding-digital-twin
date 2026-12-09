@@ -169,12 +169,18 @@ bp = axs[0].boxplot(data, positions=range(5), widths=0.5, patch_artist=True, sho
 for b, c in zip(bp["boxes"], SEQ): b.set_facecolor(c); b.set_edgecolor(INK2); b.set_linewidth(0.7)
 for k in ("whiskers", "caps", "medians"): [l.set_color(INK2) or l.set_linewidth(0.7) for l in bp[k]]
 xs = np.linspace(0, 4, 50); axs[0].plot(xs, 37 / (np.interp(xs, range(5), SPEEDS) * 10 / 60), color=C2, lw=1, ls="--", label="37 mm / v (nominal)")
-axs[0].set_xticks(range(5)); axs[0].set_xticklabels(SPEEDS); axs[0].set_xlabel("Travel speed [cm/min]"); axs[0].set_ylabel("Arc-on duration [s]"); axs[0].legend(loc="upper right")
+axs[0].set_xticks(range(5)); axs[0].set_xticklabels(SPEEDS); axs[0].set_xlabel("Travel speed [cm/min]"); axs[0].set_ylabel("Arc-on duration [s]")
+YMAX = 10.0; axs[0].set_ylim(2.5, YMAX)
+for k, d in enumerate(data):  # outliers above the axis: marked at the top edge with their value
+    for v in d[d > YMAX]:
+        axs[0].annotate(f"{v:.1f} s", (k, YMAX), (k + 0.15, YMAX - 0.55), fontsize=6, color=INK2, ha="left", va="center",
+                        arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=0.6, mutation_scale=6))
+axs[0].legend(loc="lower left")
 for ax, a, b, lab in [(axs[1], "I_set", "I_med", "current [A]"), (axs[2], "V_set", "V_med", "voltage [V]")]:
     ax.scatter(S[a], S[b], s=3, color=C1, alpha=0.6, lw=0)
     lo, hi = min(S[a].min(), S[b].min()), max(S[a].max(), S[b].max()); ax.plot([lo, hi], [lo, hi], color=MUTED, lw=0.7, ls=":")
     ax.set_xlabel(f"Set {lab}"); ax.set_ylabel(f"Measured median {lab}")
-for a, l in zip(axs, "abc"): panel(a, l)
+for a, l in zip(axs, "abc"): panel(a, l, dx=-34 if l == "a" else -46)
 fig.suptitle(f"Seam-level statistics ({len(S)} arc-on segments)", x=0.01, ha="left", fontsize=8.5, fontweight="bold")
 fig.tight_layout(); save(fig, OUT, "P1_F6_seam_statistics")
 
